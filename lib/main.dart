@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:instagram_ui_project/screens/home/home_page.dart';
+import 'package:get/get_navigation/src/root/get_material_app.dart';
+import 'features/home/presentation/pages/home_page.dart';
 
 void main() {
   runApp(const MyApp());
@@ -10,9 +11,10 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return GetMaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'Instagram UI',
+      theme: ThemeData.dark(),
       home: const HomePage(),
     );
   }
